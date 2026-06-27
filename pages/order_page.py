@@ -3,7 +3,6 @@ from locators.order_page_locators import OrderPageLocators
 from selenium.webdriver.common.keys import Keys
 from selenium.common.exceptions import TimeoutException
 import logging
-import time
 
 logger = logging.getLogger(__name__)
 
@@ -14,8 +13,10 @@ class OrderPage(BasePage):
         """Заполнение данных клиента (шаг 1)"""
         logger.info(f"Заполнение данных клиента: {name} {last_name}")
         
-        # Имя
+        # Ожидаем загрузки формы
         self.wait_for_element_visible(OrderPageLocators.NAME_INPUT)
+        
+        # Имя
         name_input = self.driver.find_element(*OrderPageLocators.NAME_INPUT)
         name_input.clear()
         name_input.send_keys(name)
@@ -36,17 +37,17 @@ class OrderPage(BasePage):
         metro_input.clear()
         metro_input.send_keys(metro_station)
         
-        # Ожидаем появления списка станций
+        # Ожидаем появления списка и выбираем первый элемент
         try:
             self.wait_for_element_visible(OrderPageLocators.METRO_LIST)
+            metro_items = self.driver.find_elements(*OrderPageLocators.METRO_ITEM)
+            if metro_items:
+                metro_items[0].click()
+                logger.info("Выбрана станция метро из списка")
         except TimeoutException:
-            logger.warning("Список станций метро не появился, пробуем еще раз")
-            metro_input.send_keys(metro_station)
-            self.wait_for_element_visible(OrderPageLocators.METRO_LIST)
-        
-        # Выбираем первую станцию из списка
-        self.wait_for_element_visible(OrderPageLocators.METRO_STATION)
-        self.click_element(OrderPageLocators.METRO_STATION)
+            # Если список не появился, пробуем нажать Enter
+            metro_input.send_keys(Keys.ENTER)
+            logger.info("Выбрана станция метро через Enter")
         
         # Телефон
         phone_input = self.driver.find_element(*OrderPageLocators.PHONE_INPUT)
@@ -57,24 +58,54 @@ class OrderPage(BasePage):
     
     def click_next_button(self):
         """Нажатие кнопки Далее"""
-        self.click_element(OrderPageLocators.NEXT_BUTTON)
-        logger.info("Нажата кнопка Далее")
+        logger.info("Нажатие кнопки 'Далее'")
         
-        # Ждем начала загрузки второй формы
+        # Прокручиваем к кнопке
+        self.scroll_to_element(OrderPageLocators.NEXT_BUTTON)
+        
+        # Ждем кликабельности и кликаем
+        self.wait_for_element_visible(OrderPageLocators.NEXT_BUTTON)
+        next_button = self.driver.find_element(*OrderPageLocators.NEXT_BUTTON)
+        self.driver.execute_script("arguments[0].click();", next_button)
+        
+        logger.info("Кнопка 'Далее' нажата")
+        
+        # Ожидаем загрузки второй формы
+        self.wait_for_second_form()
+    
+    def wait_for_second_form(self):
+        """Ожидание загрузки второй формы"""
+        logger.info("Ожидание загрузки второй формы...")
+        
+        # Ждем полной загрузки страницы
         self.wait_for_js_ready()
         
-        # Дополнительное ожидание появления элемента второй формы
-        try:
-            self.wait.until(lambda d: d.find_element(*OrderPageLocators.DATE_INPUT))
-            logger.info("Вторая форма загружена")
-        except TimeoutException:
-            logger.warning("Вторая форма не загрузилась, пробуем обновить ожидание")
-            self.wait_for_js_ready()
-            self.wait_for_element_visible(OrderPageLocators.DATE_INPUT)
+        # Пробуем найти элемент второй формы с повторными попытками
+        for attempt in range(3):
+            try:
+                # Проверяем наличие поля даты
+                date_input = self.wait_for_element_visible(OrderPageLocators.DATE_INPUT)
+                if date_input:
+                    logger.info(f"Вторая форма загружена (попытка {attempt + 1})")
+                    return
+            except TimeoutException:
+                logger.warning(f"Вторая форма не загрузилась, попытка {attempt + 1}")
+                # Небольшая пауза перед повторной попыткой
+                self.wait_for_js_ready()
+        
+        # Если не загрузилась после всех попыток, выбрасываем исключение
+        raise TimeoutException("Вторая форма не загрузилась после 3 попыток")
     
     def fill_delivery_data(self, date, rental_days, color, comment=""):
         """Заполнение данных о доставке (шаг 2)"""
         logger.info(f"Заполнение данных доставки: дата {date}, срок {rental_days} дней")
+        
+        # Проверяем, что мы на втором шаге
+        try:
+            self.wait_for_element_visible(OrderPageLocators.DELIVERY_TITLE)
+            logger.info("Подтверждено, что мы на втором шаге")
+        except TimeoutException:
+            logger.warning("Не удалось найти заголовок второго шага, продолжаем...")
         
         # Дата доставки
         self.wait_for_element_visible(OrderPageLocators.DATE_INPUT)
@@ -82,64 +113,78 @@ class OrderPage(BasePage):
         date_input.click()
         date_input.clear()
         date_input.send_keys(date)
-        
-        # Жмем Enter для подтверждения даты
         date_input.send_keys(Keys.ENTER)
-        self.wait_for_js_ready()
+        logger.info(f"Введена дата: {date}")
         
         # Срок аренды
-        self.click_element(OrderPageLocators.RENTAL_PERIOD)
-        rental_options = self.driver.find_elements(*OrderPageLocators.RENTAL_OPTION)
+        self.wait_for_element_visible(OrderPageLocators.RENTAL_PERIOD)
+        rental_period = self.driver.find_element(*OrderPageLocators.RENTAL_PERIOD)
+        rental_period.click()
         
-        # Выбираем нужный срок аренды (1-7 дней)
-        if 1 <= rental_days <= 7:
-            # В выпадающем списке пункты: "сутки", "двое суток", ..., "семеро суток"
-            rental_options[rental_days - 1].click()
+        # Ждем появления опций
+        self.wait_for_element_visible(OrderPageLocators.RENTAL_OPTIONS)
+        rental_options = self.driver.find_elements(*OrderPageLocators.RENTAL_OPTIONS)
+        
+        if rental_options:
+            # Выбираем нужный срок (1-7 дней)
+            index = min(rental_days - 1, len(rental_options) - 1)
+            rental_options[index].click()
+            logger.info(f"Выбран срок аренды: {rental_days} дней")
         else:
-            rental_options[0].click()
+            logger.error("Опции срока аренды не найдены")
+            raise Exception("Опции срока аренды не найдены")
         
         # Выбор цвета
         if color.lower() == "black":
             self.click_element(OrderPageLocators.COLOR_BLACK)
+            logger.info("Выбран черный цвет")
         elif color.lower() == "grey":
             self.click_element(OrderPageLocators.COLOR_GREY)
+            logger.info("Выбран серый цвет")
         
         # Комментарий
         if comment:
             comment_input = self.driver.find_element(*OrderPageLocators.COMMENT_INPUT)
             comment_input.click()
             comment_input.send_keys(comment)
+            logger.info(f"Добавлен комментарий: {comment}")
         
         logger.info("Данные доставки заполнены")
     
     def click_order_button(self):
         """Нажатие кнопки Заказать"""
-        self.click_element(OrderPageLocators.ORDER_BUTTON)
-        logger.info("Нажата кнопка Заказать")
+        logger.info("Нажатие кнопки 'Заказать'")
+        self.scroll_to_element(OrderPageLocators.ORDER_BUTTON)
+        self.wait_for_element_visible(OrderPageLocators.ORDER_BUTTON)
+        order_button = self.driver.find_element(*OrderPageLocators.ORDER_BUTTON)
+        self.driver.execute_script("arguments[0].click();", order_button)
+        logger.info("Кнопка 'Заказать' нажата")
     
     def confirm_order(self):
         """Подтверждение заказа"""
-        self.wait_for_element_visible(OrderPageLocators.CONFIRM_BUTTON)
-        self.click_element(OrderPageLocators.CONFIRM_BUTTON)
-        logger.info("Заказ подтвержден")
-    
-    def cancel_order(self):
-        """Отмена заказа"""
-        self.click_element(OrderPageLocators.CANCEL_BUTTON)
-        logger.info("Заказ отменен")
+        logger.info("Подтверждение заказа")
+        try:
+            self.wait_for_element_visible(OrderPageLocators.CONFIRM_BUTTON)
+            confirm_button = self.driver.find_element(*OrderPageLocators.CONFIRM_BUTTON)
+            self.driver.execute_script("arguments[0].click();", confirm_button)
+            logger.info("Заказ подтвержден")
+        except TimeoutException:
+            logger.error("Кнопка подтверждения не появилась")
+            raise
     
     def get_order_success_message(self):
         """Получение сообщения об успешном создании заказа"""
-        self.wait_for_element_visible(OrderPageLocators.ORDER_SUCCESS_MODAL)
-        self.wait_for_element_visible(OrderPageLocators.ORDER_SUCCESS_MESSAGE)
-        return self.get_text(OrderPageLocators.ORDER_SUCCESS_MESSAGE)
-    
-    def wait_for_second_form(self):
-        """Ожидание загрузки второй формы"""
-        self.wait_for_js_ready()
+        logger.info("Проверка сообщения об успехе")
+        
+        # Ждем появления модального окна
+        self.wait_for_element_visible(OrderPageLocators.SUCCESS_MODAL)
+        
+        # Получаем текст сообщения
         try:
-            self.wait_for_element_visible(OrderPageLocators.DATE_INPUT)
-            logger.info("Вторая форма загружена")
+            success_element = self.wait_for_element_visible(OrderPageLocators.SUCCESS_MESSAGE)
+            message = success_element.text
+            logger.info(f"Сообщение об успехе: {message}")
+            return message
         except TimeoutException:
-            logger.error("Вторая форма не загрузилась")
+            logger.error("Сообщение об успехе не найдено")
             raise
