@@ -20,4 +20,4 @@ class TestFAQ:
         expected_answer = TestData.FAQ_EXPECTED_ANSWERS[question_index]
         
         assert actual_answer == expected_answer, \
-            f"Неверный ответ на вопрос {question_index + 1}"
+            f"Неверный ответ на вопрос {question_index + 1}\nОжидалось: {expected_answer}\nПолучено: {actual_answer}"
