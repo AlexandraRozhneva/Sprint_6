@@ -65,3 +65,11 @@ class BasePage:
             logger.info("Страница полностью загружена")
         except TimeoutException:
             logger.warning("Таймаут ожидания загрузки JavaScript")
+    
+    def wait_for_url_change(self, old_url):
+        """Ожидание изменения URL"""
+        try:
+            self.wait.until(lambda d: d.current_url != old_url)
+            logger.info(f"URL изменился: {self.driver.current_url}")
+        except TimeoutException:
+            logger.warning("Таймаут ожидания изменения URL")
