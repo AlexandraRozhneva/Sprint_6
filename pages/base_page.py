@@ -16,6 +16,7 @@ class BasePage:
         """Клик по элементу с использованием JavaScript для обхода перекрытий"""
         try:
             element = self.wait.until(EC.element_to_be_clickable(locator))
+            self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", element)
             self.driver.execute_script("arguments[0].click();", element)
             logger.info(f"Клик по элементу {locator}")
         except TimeoutException:
@@ -65,11 +66,3 @@ class BasePage:
             logger.info("Страница полностью загружена")
         except TimeoutException:
             logger.warning("Таймаут ожидания загрузки JavaScript")
-    
-    def wait_for_url_change(self, old_url):
-        """Ожидание изменения URL"""
-        try:
-            self.wait.until(lambda d: d.current_url != old_url)
-            logger.info(f"URL изменился: {self.driver.current_url}")
-        except TimeoutException:
-            logger.warning("Таймаут ожидания изменения URL")
