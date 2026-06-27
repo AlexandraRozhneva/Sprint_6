@@ -1,7 +1,11 @@
 import pytest
+from locators.main_page_locators import MainPageLocators
 from pages.main_page import MainPage
 from pages.order_page import OrderPage
 from data.test_data import TestData
+import logging
+
+logger = logging.getLogger(__name__)
 
 class TestOrder:
     """Тесты для оформления заказа"""
@@ -14,6 +18,8 @@ class TestOrder:
         """
         Проверка позитивного сценария заказа самоката
         """
+        logger.info(f"Запуск теста заказа с данными: {order_data['name']}, кнопка: {button_location}")
+        
         main_page = MainPage(driver, wait)
         main_page.open()
         main_page.close_cookie_banner()
@@ -22,6 +28,8 @@ class TestOrder:
         if button_location == "top":
             main_page.click_order_button_top()
         else:
+            # Прокручиваем вниз к нижней кнопке
+            main_page.scroll_to_element(MainPageLocators.ORDER_BUTTON_BOTTOM)
             main_page.click_order_button_bottom()
         
         # Заполнение формы заказа
@@ -52,5 +60,7 @@ class TestOrder:
         
         # Проверка успешного создания
         success_message = order_page.get_order_success_message()
-        assert "Заказ оформлен" in success_message or "успешно" in success_message.lower(), \
+        logger.info(f"Получено сообщение: {success_message}")
+        
+        assert "Заказ оформлен" in success_message, \
             f"Сообщение об успехе не найдено. Получено: {success_message}"
