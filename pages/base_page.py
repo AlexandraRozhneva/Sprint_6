@@ -13,34 +13,40 @@ class BasePage:
         self.wait = wait
     
     def click_element(self, locator):
-        """Клик по элементу с использованием JavaScript для обхода перекрытий"""
+        """Клик по элементу с использованием JavaScript"""
         try:
-            element = self.wait.until(EC.element_to_be_clickable(locator))
+            # Прокручиваем к элементу
+            element = self.wait.until(EC.presence_of_element_located(locator))
             self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", element)
+            
+            # Ждем кликабельности
+            element = self.wait.until(EC.element_to_be_clickable(locator))
+            
+            # Кликаем через JavaScript
             self.driver.execute_script("arguments[0].click();", element)
-            logger.info(f"Клик по элементу {locator}")
+            logger.info(f"Клик по элементу выполнен")
         except TimeoutException:
-            logger.error(f"Элемент {locator} не кликабелен")
+            logger.error(f"Элемент не кликабелен")
             raise
     
     def wait_for_element_visible(self, locator):
         """Ожидание видимости элемента"""
         try:
             element = self.wait.until(EC.visibility_of_element_located(locator))
-            logger.info(f"Элемент {locator} видим")
+            logger.info(f"Элемент видим")
             return element
         except TimeoutException:
-            logger.error(f"Элемент {locator} не появился")
+            logger.error(f"Элемент не появился")
             raise
     
     def wait_for_element_present(self, locator):
         """Ожидание присутствия элемента в DOM"""
         try:
             element = self.wait.until(EC.presence_of_element_located(locator))
-            logger.info(f"Элемент {locator} присутствует в DOM")
+            logger.info(f"Элемент присутствует в DOM")
             return element
         except TimeoutException:
-            logger.error(f"Элемент {locator} не найден в DOM")
+            logger.error(f"Элемент не найден в DOM")
             raise
     
     def get_text(self, locator):
@@ -54,7 +60,7 @@ class BasePage:
         """Прокрутка до элемента"""
         element = self.wait_for_element_present(locator)
         self.driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", element)
-        logger.info(f"Прокрутка к элементу {locator}")
+        logger.info(f"Прокрутка к элементу выполнена")
         return element
     
     def wait_for_js_ready(self):
