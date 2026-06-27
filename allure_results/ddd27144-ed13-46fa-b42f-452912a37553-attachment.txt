@@ -1,0 +1,15 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:66 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:40 Элемент ('id', 'accordion__heading-4') присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:57 Прокрутка к элементу ('id', 'accordion__heading-4')
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('id', 'accordion__heading-4')
+[32mINFO    [0m pages.main_page:main_page.py:46 Нажат вопрос 5
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@id='accordion__panel-4']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@id='accordion__panel-4']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:50 Получен текст: Пока что нет! Но если что-то срочное — всегда можн
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

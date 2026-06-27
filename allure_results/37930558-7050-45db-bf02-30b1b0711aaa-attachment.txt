@@ -1,0 +1,20 @@
+2026-06-27 09:21:59,192 - INFO - Запуск теста в браузере Mozilla Firefox
+2026-06-27 09:21:59,193 - INFO - ====== WebDriver manager ======
+2026-06-27 09:22:07,964 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:22:09,008 - INFO - Getting latest mozilla release info for v0.37.0
+2026-06-27 09:22:10,150 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.0/geckodriver-v0.37.0-win64.zip
+2026-06-27 09:22:12,104 - INFO - Driver downloading response is 200
+2026-06-27 09:22:15,583 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:22:19,319 - INFO - Driver has been saved in cache [C:\Users\wolch\.wdm\drivers\geckodriver\win64\v0.37.0]
+2026-06-27 09:22:34,928 - INFO - Страница полностью загружена
+2026-06-27 09:22:34,929 - INFO - Открыта страница: https://qa-scooter.praktikum-services.ru/
+2026-06-27 09:22:35,086 - INFO - Элемент ('xpath', "//button[text()='да все привыкли']") видим
+2026-06-27 09:22:35,201 - INFO - Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+2026-06-27 09:22:35,202 - INFO - Куки-баннер закрыт
+2026-06-27 09:22:35,211 - INFO - Элемент ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']") присутствует в DOM
+2026-06-27 09:22:35,228 - INFO - Прокрутка к элементу ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']")
+2026-06-27 09:22:35,422 - INFO - Клик по элементу ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']")
+2026-06-27 09:22:35,422 - INFO - Нажата кнопка заказа (вверху)
+2026-06-27 09:22:35,650 - INFO - Клик по элементу ('xpath', "//img[@alt='Scooter']")
+2026-06-27 09:22:35,650 - INFO - Клик по логотипу Самоката
+2026-06-27 09:22:41,921 - INFO - Драйвер закрыт

@@ -1,0 +1,21 @@
+2026-06-27 09:14:17,339 - INFO - Запуск теста в браузере Mozilla Firefox
+2026-06-27 09:14:17,340 - INFO - ====== WebDriver manager ======
+2026-06-27 09:14:27,454 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:14:28,646 - INFO - Getting latest mozilla release info for v0.37.0
+2026-06-27 09:14:29,829 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.0/geckodriver-v0.37.0-win64.zip
+2026-06-27 09:14:31,782 - INFO - Driver downloading response is 200
+2026-06-27 09:14:35,314 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:14:39,337 - INFO - Driver has been saved in cache [C:\Users\wolch\.wdm\drivers\geckodriver\win64\v0.37.0]
+2026-06-27 09:14:57,555 - INFO - Страница полностью загружена
+2026-06-27 09:14:57,556 - INFO - Открыта страница: https://qa-scooter.praktikum-services.ru/
+2026-06-27 09:14:58,056 - INFO - Элемент ('xpath', "//button[text()='да все привыкли']") видим
+2026-06-27 09:14:58,373 - INFO - Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+2026-06-27 09:14:58,374 - INFO - Куки-баннер закрыт
+2026-06-27 09:14:58,388 - INFO - Элемент ('xpath', "//div[@id='accordion__heading-1']") присутствует в DOM
+2026-06-27 09:14:58,439 - INFO - Прокрутка к элементу ('xpath', "//div[@id='accordion__heading-1']")
+2026-06-27 09:14:58,512 - INFO - Клик по элементу ('xpath', "//div[@id='accordion__heading-1']")
+2026-06-27 09:14:58,512 - INFO - Нажат вопрос 2
+2026-06-27 09:14:59,086 - INFO - Элемент ('xpath', "//div[@id='accordion__panel-1']/p") видим
+2026-06-27 09:14:59,124 - INFO - Элемент ('xpath', "//div[@id='accordion__panel-1']/p") видим
+2026-06-27 09:14:59,162 - INFO - Получен текст: Пока что у нас так: один заказ — один самокат. Есл
+2026-06-27 09:15:04,348 - INFO - Драйвер закрыт

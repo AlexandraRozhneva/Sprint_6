@@ -1,0 +1,33 @@
+2026-06-27 09:19:55,725 - INFO - Запуск теста в браузере Mozilla Firefox
+2026-06-27 09:19:55,726 - INFO - ====== WebDriver manager ======
+2026-06-27 09:20:05,897 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:20:06,938 - INFO - Getting latest mozilla release info for v0.37.0
+2026-06-27 09:20:08,107 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.0/geckodriver-v0.37.0-win64.zip
+2026-06-27 09:20:10,116 - INFO - Driver downloading response is 200
+2026-06-27 09:20:13,570 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:20:17,317 - INFO - Driver has been saved in cache [C:\Users\wolch\.wdm\drivers\geckodriver\win64\v0.37.0]
+2026-06-27 09:20:33,147 - INFO - Страница полностью загружена
+2026-06-27 09:20:33,148 - INFO - Открыта страница: https://qa-scooter.praktikum-services.ru/
+2026-06-27 09:20:33,396 - INFO - Элемент ('xpath', "//button[text()='да все привыкли']") видим
+2026-06-27 09:20:33,846 - INFO - Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+2026-06-27 09:20:33,847 - INFO - Куки-баннер закрыт
+2026-06-27 09:20:33,880 - INFO - Элемент ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']") присутствует в DOM
+2026-06-27 09:20:34,140 - INFO - Прокрутка к элементу ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']")
+2026-06-27 09:20:34,309 - INFO - Клик по элементу ('xpath', "//button[contains(@class, 'Button_Button__ra12g') and text()='Заказать']")
+2026-06-27 09:20:34,310 - INFO - Нажата кнопка заказа (вверху)
+2026-06-27 09:20:34,312 - INFO - Заполнение данных клиента: Алексей Иванов
+2026-06-27 09:20:34,423 - INFO - Элемент ('xpath', "//input[@placeholder='* Имя']") видим
+2026-06-27 09:20:34,498 - INFO - Клик по элементу ('xpath', "//input[@placeholder='* Имя']")
+2026-06-27 09:20:35,919 - INFO - Клик по элементу ('xpath', "//input[@placeholder='* Фамилия']")
+2026-06-27 09:20:36,108 - INFO - Клик по элементу ('xpath', "//input[@placeholder='* Адрес: куда привезти заказ']")
+2026-06-27 09:20:36,375 - INFO - Клик по элементу ('xpath', "//input[@placeholder='* Станция метро']")
+2026-06-27 09:20:36,893 - INFO - Элемент ('xpath', "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]") видим
+2026-06-27 09:20:36,958 - INFO - Клик по элементу ('xpath', "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]")
+2026-06-27 09:20:36,999 - INFO - Клик по элементу ('xpath', "//input[@placeholder='* Телефон: на него позвонит курьер']")
+2026-06-27 09:20:37,168 - INFO - Данные клиента заполнены
+2026-06-27 09:20:37,236 - INFO - Клик по элементу ('xpath', "//button[text()='Далее']")
+2026-06-27 09:20:37,245 - INFO - Страница полностью загружена
+2026-06-27 09:20:37,245 - INFO - Нажата кнопка Далее
+2026-06-27 09:20:37,255 - INFO - Страница полностью загружена
+2026-06-27 09:20:53,335 - ERROR - Элемент ('xpath', "//input[@placeholder='* Когда привезти самокат']") не появился
+2026-06-27 09:20:58,001 - INFO - Драйвер закрыт

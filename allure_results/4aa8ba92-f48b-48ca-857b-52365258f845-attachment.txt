@@ -1,0 +1,15 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:65 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:20 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:39 Элемент ('id', 'accordion__heading-5') присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:56 Прокрутка к элементу ('id', 'accordion__heading-5')
+[32mINFO    [0m pages.base_page:base_page.py:20 Клик по элементу ('id', 'accordion__heading-5')
+[32mINFO    [0m pages.main_page:main_page.py:46 Нажат вопрос 6
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//div[@id='accordion__panel-5']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//div[@id='accordion__panel-5']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:49 Получен текст: Самокат приезжает к вам с полной зарядкой. Этого х
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

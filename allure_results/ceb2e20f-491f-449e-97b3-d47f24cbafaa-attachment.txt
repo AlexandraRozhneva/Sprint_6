@@ -1,0 +1,27 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m tests.test_order:test_order.py:21 Запуск теста заказа с данными: Екатерина, кнопка: bottom
+[32mINFO    [0m pages.base_page:base_page.py:66 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:40 Элемент ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:57 Прокрутка к элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.base_page:base_page.py:40 Элемент ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:57 Прокрутка к элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.main_page:main_page.py:39 Нажата кнопка заказа (внизу)
+[32mINFO    [0m pages.order_page:order_page.py:15 Заполнение данных клиента: Екатерина Петрова
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//input[@placeholder='* Имя']") видим
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@class='select-search__select']") видим
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]") видим
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]")
+[32mINFO    [0m pages.order_page:order_page.py:56 Данные клиента заполнены
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//button[text()='Далее']")
+[32mINFO    [0m pages.order_page:order_page.py:61 Нажата кнопка Далее
+[32mINFO    [0m pages.base_page:base_page.py:66 Страница полностью загружена
+[33mWARNING [0m pages.order_page:order_page.py:71 Вторая форма не загрузилась, пробуем обновить ожидание
+[32mINFO    [0m pages.base_page:base_page.py:66 Страница полностью загружена
+[31m[1mERROR   [0m pages.base_page:base_page.py:33 Элемент ('xpath', "//input[@placeholder='* Когда привезти самокат']") не появился
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт
