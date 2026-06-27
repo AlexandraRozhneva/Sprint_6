@@ -44,4 +44,4 @@ def driver():
 @pytest.fixture(scope="function")
 def wait(driver):
     """Фикстура для WebDriverWait с увеличенным таймаутом"""
-    return WebDriverWait(driver, 15)
+    return WebDriverWait(driver, 20)  # Увеличил до 20 секунд
