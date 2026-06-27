@@ -3,7 +3,6 @@ from selenium import webdriver
 from selenium.webdriver.firefox.service import Service as FirefoxService
 from selenium.webdriver.firefox.options import Options as FirefoxOptions
 from selenium.webdriver.support.ui import WebDriverWait
-from webdriver_manager.firefox import GeckoDriverManager
 import logging
 import os
 
@@ -31,7 +30,19 @@ def driver():
     # Раскомментировать для headless режима
     # options.add_argument("--headless")
     
-    service = FirefoxService(GeckoDriverManager().install())
+    # Вариант 1: Если geckodriver находится в PATH
+    # service = FirefoxService()
+    
+    # Вариант 2: Указать путь к geckodriver напрямую
+    geckodriver_path = os.path.join(os.path.dirname(__file__), "geckodriver.exe")
+    if os.path.exists(geckodriver_path):
+        service = FirefoxService(executable_path=geckodriver_path)
+        logger.info(f"Используется geckodriver по пути: {geckodriver_path}")
+    else:
+        # Если geckodriver не найден в папке проекта, ищем в PATH
+        service = FirefoxService()
+        logger.info("Используется geckodriver из системного PATH")
+    
     driver = webdriver.Firefox(service=service, options=options)
     driver.implicitly_wait(5)
     driver.set_page_load_timeout(30)
@@ -44,4 +55,4 @@ def driver():
 @pytest.fixture(scope="function")
 def wait(driver):
     """Фикстура для WebDriverWait с увеличенным таймаутом"""
-    return WebDriverWait(driver, 20)  # Увеличил до 20 секунд
+    return WebDriverWait(driver, 20)
