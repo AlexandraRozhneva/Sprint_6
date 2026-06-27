@@ -65,3 +65,12 @@ class MainPage(BasePage):
     def get_current_url(self):
         """Получение текущего URL"""
         return self.driver.current_url
+    
+    def get_window_handles(self):
+        """Получение списка открытых окон"""
+        return self.driver.window_handles
+    
+    def switch_to_window(self, window_handle):
+        """Переключение на указанное окно"""
+        self.driver.switch_to.window(window_handle)
+        logger.info(f"Переключено на окно: {window_handle}")
