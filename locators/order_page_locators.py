@@ -13,6 +13,7 @@ class OrderPageLocators:
     
     # Выбор станции метро из выпадающего списка
     METRO_STATION = (By.XPATH, "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]")
+    METRO_LIST = (By.XPATH, "//div[@class='select-search__select']")
     
     # Шаг 2: Данные о доставке
     DATE_INPUT = (By.XPATH, "//input[@placeholder='* Когда привезти самокат']")
@@ -20,8 +21,8 @@ class OrderPageLocators:
     RENTAL_OPTION = (By.XPATH, "//div[contains(@class, 'Dropdown-option')]")
     
     # Цвет самоката
-    COLOR_BLACK = (By.XPATH, "//input[@id='black']")
-    COLOR_GREY = (By.XPATH, "//input[@id='grey']")
+    COLOR_BLACK = (By.ID, "black")
+    COLOR_GREY = (By.ID, "grey")
     
     COMMENT_INPUT = (By.XPATH, "//input[@placeholder='Комментарий для курьера']")
     
@@ -31,3 +32,4 @@ class OrderPageLocators:
     
     # Успешное создание заказа
     ORDER_SUCCESS_MESSAGE = (By.XPATH, "//div[contains(@class, 'Order_ModalHeader__3FDaJ')]")
+    ORDER_SUCCESS_MODAL = (By.XPATH, "//div[contains(@class, 'Order_Modal')]")
