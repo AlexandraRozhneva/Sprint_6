@@ -20,26 +20,47 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+def pytest_addoption(parser):
+    """Добавление опций командной строки"""
+    parser.addoption(
+        "--headless",
+        action="store_true",
+        default=False,
+        help="Запуск браузера в headless режиме"
+    )
+    parser.addoption(
+        "--browser",
+        action="store",
+        default="firefox",
+        help="Выбор браузера: firefox (по умолчанию)"
+    )
+    parser.addoption(
+        "--geckodriver",
+        action="store",
+        default=None,
+        help="Путь к geckodriver"
+    )
+
 @pytest.fixture(scope="function")
-def driver():
+def driver(request):
     """Фикстура для создания и закрытия драйвера Firefox"""
     logger.info("Запуск теста в браузере Mozilla Firefox")
+    
     options = FirefoxOptions()
     options.add_argument("--width=1920")
     options.add_argument("--height=1080")
-    # Раскомментировать для headless режима
-    # options.add_argument("--headless")
     
-    # Вариант 1: Если geckodriver находится в PATH
-    # service = FirefoxService()
+    # Проверка headless режима
+    if request.config.getoption("--headless"):
+        options.add_argument("--headless")
+        logger.info("Запуск в headless режиме")
     
-    # Вариант 2: Указать путь к geckodriver напрямую
-    geckodriver_path = os.path.join(os.path.dirname(__file__), "geckodriver.exe")
-    if os.path.exists(geckodriver_path):
+    # Создание сервиса
+    geckodriver_path = request.config.getoption("--geckodriver")
+    if geckodriver_path and os.path.exists(geckodriver_path):
         service = FirefoxService(executable_path=geckodriver_path)
-        logger.info(f"Используется geckodriver по пути: {geckodriver_path}")
+        logger.info(f"Используется geckodriver: {geckodriver_path}")
     else:
-        # Если geckodriver не найден в папке проекта, ищем в PATH
         service = FirefoxService()
         logger.info("Используется geckodriver из системного PATH")
     
