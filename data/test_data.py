@@ -9,7 +9,7 @@ class TestData:
             "address": "ул. Пушкина, д. 10",
             "metro": "Арбатская",
             "phone": "89123456789",
-            "date": "30.06.2026",
+            "date": "02.07.2026",
             "rental_days": 3,
             "color": "black",
             "comment": "Позвоните за час"
@@ -20,7 +20,7 @@ class TestData:
             "address": "пр. Ленина, д. 5",
             "metro": "Парк культуры",
             "phone": "89234567890",
-            "date": "01.07.2026",
+            "date": "03.07.2026",
             "rental_days": 5,
             "color": "grey",
             "comment": "Домофон не работает"
