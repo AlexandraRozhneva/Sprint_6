@@ -1,7 +1,6 @@
 import allure
 import pytest
 from pages.main_page import MainPage
-from locators.main_page_locators import MainPageLocators
 import logging
 
 logger = logging.getLogger(__name__)
@@ -50,28 +49,11 @@ class TestRedirects:
         # Клик по логотипу Яндекса
         main_page.click_yandex_logo()
         
-        # Ждем открытия нового окна
-        wait.until(lambda d: len(main_page.get_window_handles()) > original_windows_count)
-        
-        # Получаем все окна
-        all_windows = main_page.get_window_handles()
-        logger.info(f"Количество окон после клика: {len(all_windows)}")
-        
-        # Находим новое окно
-        new_window = None
-        for window in all_windows:
-            if window != original_window:
-                new_window = window
-                break
-        
-        assert new_window is not None, "Новое окно не открылось"
-        
         # Переключаемся на новое окно через метод страницы
-        main_page.switch_to_window(new_window)
+        main_page.switch_to_new_window(original_window)
         
-        # Ожидаем загрузки страницы в новом окне
-        wait.until(lambda d: main_page.get_current_url() != "about:blank")
-        wait.until(lambda d: "dzen.ru" in main_page.get_current_url() or "yandex" in main_page.get_current_url().lower())
+        # Ожидаем загрузки страницы в новом окне через метод страницы
+        main_page.wait_for_url_contains("dzen.ru")
         
         # Проверяем URL нового окна через метод страницы
         current_url = main_page.get_current_url()
@@ -80,7 +62,7 @@ class TestRedirects:
         assert "dzen.ru" in current_url or "yandex" in current_url.lower(), \
             f"Неверный URL после клика по логотипу Яндекса: {current_url}"
         
-        # Закрываем новое окно и возвращаемся к основному через методы страницы
+        # Закрываем новое окно и возвращаемся к основному
         main_page.close_current_window()
         main_page.switch_to_window(original_window)
         logger.info("Новое окно закрыто, возврат к основному окну")
