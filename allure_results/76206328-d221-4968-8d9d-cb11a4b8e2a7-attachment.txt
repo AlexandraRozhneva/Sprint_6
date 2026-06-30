@@ -1,0 +1,15 @@
+[32mINFO    [0m conftest:conftest.py:47 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:65 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:79 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:20 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:23 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:28 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:70 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:23 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:52 Нажат вопрос 7
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:62 Получен текст: Да, пока самокат не привезли. Штрафа не будет, объ
+[32mINFO    [0m conftest:conftest.py:74 Драйвер закрыт
