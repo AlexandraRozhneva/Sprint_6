@@ -28,7 +28,11 @@ class TestOrder:
         main_page.click_order_button_top()
         logger.info("Перешли на страницу заказа")
         
-        self._complete_order(driver, wait, order_data)
+        order_page = OrderPage(driver, wait)
+        success_message = order_page.complete_order(order_data)
+        
+        assert "Заказ оформлен" in success_message, \
+            f"Сообщение об успехе не найдено. Получено: {success_message}"
         
         logger.info("=== ТЕСТ УСПЕШНО ЗАВЕРШЕН ===")
     
@@ -50,41 +54,10 @@ class TestOrder:
         main_page.click_order_button_bottom()
         logger.info("Перешли на страницу заказа")
         
-        self._complete_order(driver, wait, order_data)
-        
-        logger.info("=== ТЕСТ УСПЕШНО ЗАВЕРШЕН ===")
-    
-    def _complete_order(self, driver, wait, order_data):
-        """Вспомогательный метод для завершения заказа"""
         order_page = OrderPage(driver, wait)
-        
-        # Шаг 1 - заполняем данные клиента
-        order_page.fill_customer_data(
-            order_data["name"],
-            order_data["last_name"],
-            order_data["address"],
-            order_data["metro"],
-            order_data["phone"]
-        )
-        
-        # Нажимаем "Далее"
-        order_page.click_next_button()
-        
-        # Шаг 2 - заполняем данные доставки
-        order_page.fill_delivery_data(
-            order_data["date"],
-            order_data["rental_days"],
-            order_data["color"],
-            order_data.get("comment", "")
-        )
-        
-        # Завершаем заказ
-        order_page.click_order_button()
-        order_page.confirm_order()
-        
-        # Проверяем успешность
-        success_message = order_page.get_order_success_message()
-        logger.info(f"Сообщение об успехе: {success_message}")
+        success_message = order_page.complete_order(order_data)
         
         assert "Заказ оформлен" in success_message, \
             f"Сообщение об успехе не найдено. Получено: {success_message}"
+        
+        logger.info("=== ТЕСТ УСПЕШНО ЗАВЕРШЕН ===")
