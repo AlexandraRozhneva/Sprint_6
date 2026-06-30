@@ -1,0 +1,14 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент ('xpath', "//div[contains(@class, 'Header_Nav')]//button[text()='Заказать']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу ('xpath', "//div[contains(@class, 'Header_Nav')]//button[text()='Заказать']")
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//div[contains(@class, 'Header_Nav')]//button[text()='Заказать']")
+[32mINFO    [0m pages.main_page:main_page.py:33 Нажата кнопка заказа (вверху)
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//img[@alt='Scooter']")
+[32mINFO    [0m pages.main_page:main_page.py:57 Клик по логотипу Самоката
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

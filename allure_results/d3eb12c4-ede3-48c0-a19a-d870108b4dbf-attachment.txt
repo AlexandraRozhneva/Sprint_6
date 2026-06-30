@@ -1,0 +1,62 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m tests.test_order:test_order.py:21 === ЗАПУСК ТЕСТА ЗАКАЗА ===
+[32mINFO    [0m tests.test_order:test_order.py:22 Данные: Екатерина Петрова
+[32mINFO    [0m tests.test_order:test_order.py:23 Кнопка: bottom
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:39 Нажата кнопка заказа (внизу)
+[32mINFO    [0m tests.test_order:test_order.py:37 Перешли на страницу заказа
+[32mINFO    [0m pages.order_page:order_page.py:14 Заполнение данных клиента: Екатерина Петрова
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:46 Выбрана станция метро из списка
+[32mINFO    [0m pages.order_page:order_page.py:57 Данные клиента заполнены
+[32mINFO    [0m pages.order_page:order_page.py:61 Нажатие кнопки 'Далее'
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:71 Кнопка 'Далее' нажата
+[32mINFO    [0m pages.order_page:order_page.py:78 Ожидание загрузки второй формы...
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:89 Вторая форма загружена (попытка 1)
+[32mINFO    [0m pages.order_page:order_page.py:101 Заполнение данных доставки: дата 01.07.2026, срок 5 дней
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:106 Подтверждено, что мы на втором шаге
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:117 Введена дата: 01.07.2026
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:132 Выбран срок аренды: 5 дней
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу выполнен
+[32mINFO    [0m pages.order_page:order_page.py:143 Выбран серый цвет
+[32mINFO    [0m pages.order_page:order_page.py:150 Добавлен комментарий: Домофон не работает
+[32mINFO    [0m pages.order_page:order_page.py:152 Данные доставки заполнены
+[32mINFO    [0m pages.order_page:order_page.py:156 Нажатие кнопки 'Заказать'
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:161 Кнопка 'Заказать' нажата
+[32mINFO    [0m pages.order_page:order_page.py:165 Подтверждение заказа
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:170 Заказ подтвержден
+[32mINFO    [0m pages.order_page:order_page.py:177 Проверка сообщения об успехе
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.order_page:order_page.py:186 Сообщение об успехе: Заказ оформлен
+Номер заказа: .  Запишите его:
+пригодится, чтобы отслеживать статус
+[32mINFO    [0m tests.test_order:test_order.py:68 Сообщение об успехе: Заказ оформлен
+Номер заказа: .  Запишите его:
+пригодится, чтобы отслеживать статус
+[32mINFO    [0m tests.test_order:test_order.py:73 === ТЕСТ УСПЕШНО ЗАВЕРШЕН ===
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

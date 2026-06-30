@@ -1,0 +1,15 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:46 Нажат вопрос 8
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:56 Получен текст: Да, обязательно. Всем самокатов! И Москве, и Моско
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

@@ -1,0 +1,43 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m tests.test_order:test_order.py:21 === Запуск теста заказа ===
+[32mINFO    [0m tests.test_order:test_order.py:22 Данные: Екатерина Петрова
+[32mINFO    [0m tests.test_order:test_order.py:23 Кнопка: bottom
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//div[contains(@class, 'Home_FinishButton')]//button[text()='Заказать']")
+[32mINFO    [0m pages.main_page:main_page.py:39 Нажата кнопка заказа (внизу)
+[32mINFO    [0m tests.test_order:test_order.py:36 Переход на страницу заказа
+[32mINFO    [0m pages.order_page:order_page.py:14 Заполнение данных клиента: Екатерина Петрова
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//input[@placeholder='* Имя']") видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//input[@placeholder='* Имя']") видим
+[32mINFO    [0m pages.order_page:order_page.py:23 Введено имя: Екатерина
+[32mINFO    [0m pages.order_page:order_page.py:29 Введена фамилия: Петрова
+[32mINFO    [0m pages.order_page:order_page.py:35 Введен адрес: пр. Ленина, д. 5
+[32mINFO    [0m pages.order_page:order_page.py:42 Введена станция метро: Парк культуры
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//div[@class='select-search__select']") видим
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//div[@class='select-search__select']//button[contains(@class, 'Order_SelectOption')]") видим
+[32mINFO    [0m pages.order_page:order_page.py:49 Выбрана станция метро из списка
+[32mINFO    [0m pages.order_page:order_page.py:58 Введен телефон: 89234567890
+[32mINFO    [0m pages.order_page:order_page.py:60 Данные клиента заполнены
+[32mINFO    [0m pages.order_page:order_page.py:64 Попытка нажать кнопку 'Далее'
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент ('xpath', "//button[text()='Далее']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу ('xpath', "//button[text()='Далее']")
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//button[text()='Далее']") видим
+[32mINFO    [0m pages.order_page:order_page.py:75 Нажата кнопка Далее
+[32mINFO    [0m pages.order_page:order_page.py:157 Ожидание загрузки второй формы...
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//input[@placeholder='* Когда привезти самокат']") видим
+[32mINFO    [0m pages.order_page:order_page.py:166 Вторая форма успешно загружена
+[32mINFO    [0m pages.order_page:order_page.py:82 Заполнение данных доставки: дата 29.06.2026, срок 5 дней
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//input[@placeholder='* Когда привезти самокат']") видим
+[32mINFO    [0m pages.order_page:order_page.py:91 Введена дата: 29.06.2026
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//div[contains(@class, 'Dropdown-control')]")
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

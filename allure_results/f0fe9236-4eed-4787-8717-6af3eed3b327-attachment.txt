@@ -1,0 +1,19 @@
+[32mINFO    [0m conftest:conftest.py:47 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:65 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:61 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:20 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:23 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:28 Куки-баннер закрыт
+[32mINFO    [0m tests.test_redirects:test_redirects.py:48 Исходное количество окон: 1
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:52 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:23 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:72 Клик по логотипу Яндекса
+[32mINFO    [0m tests.test_redirects:test_redirects.py:58 Количество окон после клика: 2
+[32mINFO    [0m pages.base_page:base_page.py:82 Переключено на окно: ec131e8f-429d-4f7f-bb07-55a276febb39
+[32mINFO    [0m tests.test_redirects:test_redirects.py:78 URL в новом окне: https://sso.dzen.ru/install?uuid=a991980b-4e17-4f07-96e8-6f52446bc7b5
+[32mINFO    [0m pages.base_page:base_page.py:88 Текущее окно закрыто
+[32mINFO    [0m pages.base_page:base_page.py:82 Переключено на окно: c5527633-2004-4f7f-b3eb-95ef487da737
+[32mINFO    [0m tests.test_redirects:test_redirects.py:86 Новое окно закрыто, возврат к основному окну
+[32mINFO    [0m conftest:conftest.py:74 Драйвер закрыт

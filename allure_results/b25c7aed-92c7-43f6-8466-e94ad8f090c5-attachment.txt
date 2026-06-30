@@ -1,0 +1,17 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:72 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:36 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m tests.test_redirects:test_redirects.py:39 Исходное количество окон: 1
+[32mINFO    [0m pages.base_page:base_page.py:46 Элемент ('xpath', "//img[@alt='Yandex']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:63 Прокрутка к элементу ('xpath', "//img[@alt='Yandex']")
+[32mINFO    [0m pages.base_page:base_page.py:27 Клик по элементу ('xpath', "//img[@alt='Yandex']")
+[32mINFO    [0m pages.main_page:main_page.py:63 Клик по логотипу Яндекса
+[32mINFO    [0m tests.test_redirects:test_redirects.py:49 Количество окон после клика: 2
+[32mINFO    [0m pages.main_page:main_page.py:76 Переключено на окно: 2d0683f3-d44f-42b1-ab9a-1b04674a8c37
+[32mINFO    [0m tests.test_redirects:test_redirects.py:69 URL в новом окне: https://sso.passport.yandex.ru/push?uuid=1355ed42-8232-42b2-b2a9-2944b9e816f9&retpath=https%3A%2F%2Fdzen.ru%2F%3Fyredirect%3Dtrue%26is_autologin_ya%3Dtrue
+[32mINFO    [0m tests.test_redirects:test_redirects.py:77 Новое окно закрыто, возврат к основному окну
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

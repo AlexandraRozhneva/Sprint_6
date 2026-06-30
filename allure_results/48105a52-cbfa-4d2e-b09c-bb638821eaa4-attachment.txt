@@ -1,0 +1,21 @@
+[32mINFO    [0m conftest:conftest.py:27 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m WDM:logger.py:11 ====== WebDriver manager ======
+[32mINFO    [0m WDM:logger.py:11 Get LATEST geckodriver version for None firefox
+[32mINFO    [0m WDM:logger.py:11 Getting latest mozilla release info for v0.37.0
+[32mINFO    [0m WDM:logger.py:11 About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.0/geckodriver-v0.37.0-win64.zip
+[32mINFO    [0m WDM:logger.py:11 Driver downloading response is 200
+[32mINFO    [0m WDM:logger.py:11 Get LATEST geckodriver version for None firefox
+[32mINFO    [0m WDM:logger.py:11 Driver has been saved in cache [C:\Users\wolch\.wdm\drivers\geckodriver\win64\v0.37.0]
+[32mINFO    [0m pages.base_page:base_page.py:65 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:20 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:39 Элемент ('xpath', "//div[@id='accordion__heading-6']") присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:56 Прокрутка к элементу ('xpath', "//div[@id='accordion__heading-6']")
+[32mINFO    [0m pages.base_page:base_page.py:20 Клик по элементу ('xpath', "//div[@id='accordion__heading-6']")
+[32mINFO    [0m pages.main_page:main_page.py:46 Нажат вопрос 7
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//div[@id='accordion__panel-6']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:29 Элемент ('xpath', "//div[@id='accordion__panel-6']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:49 Получен текст: Да, пока самокат не привезли. Штрафа не будет, объ
+[32mINFO    [0m conftest:conftest.py:42 Драйвер закрыт

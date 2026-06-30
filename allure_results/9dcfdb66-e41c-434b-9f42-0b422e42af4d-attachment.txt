@@ -1,0 +1,15 @@
+[32mINFO    [0m conftest:conftest.py:26 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:44 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:66 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:18 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//button[text()='да все привыкли']") видим
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+[32mINFO    [0m pages.main_page:main_page.py:25 Куки-баннер закрыт
+[32mINFO    [0m pages.base_page:base_page.py:40 Элемент ('id', 'accordion__heading-1') присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:57 Прокрутка к элементу ('id', 'accordion__heading-1')
+[32mINFO    [0m pages.base_page:base_page.py:21 Клик по элементу ('id', 'accordion__heading-1')
+[32mINFO    [0m pages.main_page:main_page.py:46 Нажат вопрос 2
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@id='accordion__panel-1']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:30 Элемент ('xpath', "//div[@id='accordion__panel-1']/p") видим
+[32mINFO    [0m pages.base_page:base_page.py:50 Получен текст: Пока что у нас так: один заказ — один самокат. Есл
+[32mINFO    [0m conftest:conftest.py:53 Драйвер закрыт

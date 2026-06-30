@@ -1,0 +1,4 @@
+__pycache__
+coverage.json
+.coverage
+logs/test.log

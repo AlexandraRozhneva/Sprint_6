@@ -1,0 +1,3 @@
+2026-06-27 09:44:52,391 - INFO - Запуск теста в браузере Mozilla Firefox
+2026-06-27 09:44:52,391 - INFO - ====== WebDriver manager ======
+2026-06-27 09:45:02,350 - INFO - Get LATEST geckodriver version for None firefox

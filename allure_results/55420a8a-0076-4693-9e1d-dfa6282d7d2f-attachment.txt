@@ -1,0 +1,20 @@
+[32mINFO    [0m conftest:conftest.py:47 Запуск теста в браузере Mozilla Firefox
+[32mINFO    [0m conftest:conftest.py:65 Используется geckodriver из системного PATH
+[32mINFO    [0m pages.base_page:base_page.py:92 Страница полностью загружена
+[32mINFO    [0m pages.main_page:main_page.py:20 Открыта страница: https://qa-scooter.praktikum-services.ru/
+[32mINFO    [0m pages.base_page:base_page.py:34 Элемент видим
+[32mINFO    [0m pages.base_page:base_page.py:24 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:28 Куки-баннер закрыт
+[32mINFO    [0m tests.test_redirects:test_redirects.py:47 Исходное количество окон: 1
+[32mINFO    [0m pages.base_page:base_page.py:45 Элемент присутствует в DOM
+[32mINFO    [0m pages.base_page:base_page.py:82 Прокрутка к элементу выполнена
+[32mINFO    [0m pages.base_page:base_page.py:24 Клик по элементу выполнен
+[32mINFO    [0m pages.main_page:main_page.py:72 Клик по логотипу Яндекса
+[32mINFO    [0m pages.base_page:base_page.py:129 Переключено на окно: 0e351a0b-b398-4c75-9432-3b858977a8e7
+[32mINFO    [0m pages.base_page:base_page.py:120 Переключено на новое окно
+[32mINFO    [0m pages.base_page:base_page.py:135 URL содержит: dzen.ru
+[32mINFO    [0m tests.test_redirects:test_redirects.py:60 URL в новом окне: https://sso.passport.yandex.ru/push?uuid=93a4a123-3a1d-43a6-9472-877e88c24348&retpath=https%3A%2F%2Fdzen.ru%2F%3Fyredirect%3Dtrue%26is_autologin_ya%3Dtrue
+[32mINFO    [0m pages.base_page:base_page.py:141 Текущее окно закрыто
+[32mINFO    [0m pages.base_page:base_page.py:129 Переключено на окно: 95958d3d-ec92-4bfc-a7e8-58c0a0a7c6c5
+[32mINFO    [0m tests.test_redirects:test_redirects.py:68 Новое окно закрыто, возврат к основному окну
+[32mINFO    [0m conftest:conftest.py:74 Драйвер закрыт

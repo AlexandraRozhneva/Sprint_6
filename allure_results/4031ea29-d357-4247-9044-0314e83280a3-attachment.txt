@@ -1,0 +1,18 @@
+2026-06-27 09:22:41,941 - INFO - Запуск теста в браузере Mozilla Firefox
+2026-06-27 09:22:41,941 - INFO - ====== WebDriver manager ======
+2026-06-27 09:22:51,399 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:22:52,466 - INFO - Getting latest mozilla release info for v0.37.0
+2026-06-27 09:22:53,644 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.37.0/geckodriver-v0.37.0-win64.zip
+2026-06-27 09:22:55,625 - INFO - Driver downloading response is 200
+2026-06-27 09:22:59,631 - INFO - Get LATEST geckodriver version for None firefox
+2026-06-27 09:23:03,472 - INFO - Driver has been saved in cache [C:\Users\wolch\.wdm\drivers\geckodriver\win64\v0.37.0]
+2026-06-27 09:23:19,370 - INFO - Страница полностью загружена
+2026-06-27 09:23:19,371 - INFO - Открыта страница: https://qa-scooter.praktikum-services.ru/
+2026-06-27 09:23:19,528 - INFO - Элемент ('xpath', "//button[text()='да все привыкли']") видим
+2026-06-27 09:23:19,919 - INFO - Клик по элементу ('xpath', "//button[text()='да все привыкли']")
+2026-06-27 09:23:19,919 - INFO - Куки-баннер закрыт
+2026-06-27 09:23:19,958 - INFO - Элемент ('xpath', "//img[@alt='Yandex']") присутствует в DOM
+2026-06-27 09:23:19,982 - INFO - Прокрутка к элементу ('xpath', "//img[@alt='Yandex']")
+2026-06-27 09:23:20,212 - INFO - Клик по элементу ('xpath', "//img[@alt='Yandex']")
+2026-06-27 09:23:20,212 - INFO - Клик по логотипу Яндекса
+2026-06-27 09:23:26,261 - INFO - Драйвер закрыт
