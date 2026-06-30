@@ -62,7 +62,4 @@ class TestRedirects:
         assert "dzen.ru" in current_url or "yandex" in current_url.lower(), \
             f"Неверный URL после клика по логотипу Яндекса: {current_url}"
         
-        # Закрываем новое окно и возвращаемся к основному
-        main_page.close_current_window()
-        main_page.switch_to_window(original_window)
-        logger.info("Новое окно закрыто, возврат к основному окну")
+        
